@@ -5,7 +5,7 @@ package.domain = org.khudancu
 source.dir = .
 source.include_exts = py,png,jpg,kv,atlas,db
 version = 2.0
-requirements = python3,kivy==2.2.1,flask,werkzeug,jinja2,itsdangerous,click,blinker,markupsafe,pyjnius,android
+requirements = python3==3.11.5,kivy==2.2.1,flask,werkzeug,jinja2,itsdangerous,click,blinker,markupsafe,pyjnius,android
 orientation = portrait
 fullscreen = 0
 android.permissions = INTERNET,WRITE_EXTERNAL_STORAGE,READ_EXTERNAL_STORAGE
