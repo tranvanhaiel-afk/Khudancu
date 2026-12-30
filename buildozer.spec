@@ -5,7 +5,7 @@ package.domain = org.khudancu
 source.dir = .
 source.include_exts = py,png,jpg,kv,atlas,db
 version = 2.0
-requirements = python3,kivy,flask,werkzeug,jinja2,itsdangerous,click,blinker,markupsafe,pyjnius,android
+requirements = python3,kivy==2.2.1,flask,werkzeug,jinja2,itsdangerous,click,blinker,markupsafe,pyjnius,android
 orientation = portrait
 fullscreen = 0
 android.permissions = INTERNET,WRITE_EXTERNAL_STORAGE,READ_EXTERNAL_STORAGE
@@ -14,7 +14,7 @@ android.minapi = 24
 android.ndk = 25b
 android.accept_sdk_license = True
 android.archs = arm64-v8a
-p4a.branch = develop
+p4a.branch = master
 [buildozer]
 log_level = 2
 warn_on_root = 1
